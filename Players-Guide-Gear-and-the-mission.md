@@ -23,7 +23,7 @@
 <p>Drag an item from a gear compendium, or from the catalog browser, onto your sheet. Then set where it <em>came from</em> (a mission pick, a Possession and so on): that decides what it counts against and whether it goes back when the mission ends. Gear with no source doesn't count against any picks yet, and is marked until you set one.</p>
 <h2>The Gear Picks window</h2>
 <p>On the Back of the sheet, the button in the Mission Gear box opens your picks by category: what each class gives, what you've spent, and your Reserve. It also holds the team pick (three agents each give up a pick for one chosen as if the Caliber were 1 higher) and picks traded for upgrades. An agent built from an archetype has a <strong>Signature kit</strong> button that spends the picks left on that archetype's favorite gear, at the best Caliber the mission allows.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/gear-picks.dark.webp"><img src="images/gear-picks.light.webp" alt="The Gear Picks window for Julian Ashcombe, with his picks by category"></picture></p>
+<p><picture><img src="images/gear-picks.light.webp" alt="The Gear Picks window for Julian Ashcombe, with his picks by category"></picture></p>
 <h2>During the mission</h2>
 <ul>
 <li><strong>Request check.</strong> Picks you held back in Reserve can be called in later with a Request check, from the Request check row on the Front. It spends the Reserve pick and an action die for each point of Caliber you ask for, and teammates may chip in dice. If it's granted, the card says when the item arrives and offers to add it to your sheet.</li>

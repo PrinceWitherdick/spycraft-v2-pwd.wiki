@@ -13,6 +13,6 @@
 <li><strong>Compendiums.</strong> Classes, Talents, Specialties, feats, gear, weapons, armor, vehicles, upgrades and the Dramatic Conflict Strategy cards. Each entry's description is short and written for this system, and it cites the rulebook page it comes from.</li>
 <li><strong>Tooltips.</strong> Hover over a number on the sheet to see what it's made of, and over a button to see what it does. Page numbers in tooltips and cards are the PDF's page numbers, which run 2 ahead of the numbers printed on the pages.</li>
 </ul>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/catalog.dark.webp"><img src="images/catalog.light.webp" alt="The catalog browser listing weapons, with filters and each weapon's numbers"></picture></p>
+<p><picture><img src="images/catalog.light.webp" alt="The catalog browser listing weapons, with filters and each weapon's numbers"></picture></p>
 <h2>Optional modules</h2>
 <p>Your GC may turn on modules for 3D dice and weapon animations. Nothing depends on them: every roll and result works the same with or without them.</p>

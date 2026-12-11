@@ -22,7 +22,7 @@
 <p>Mission gear isn't chosen here. You pick it at the start of each mission (see <em>Gear and the mission</em>).</p>
 <h2>Archetypes</h2>
 <p>The Concept step offers ready-made archetypes, at least one for every base class. Each card names the kind of spy it's modeled on and the classes it grows into. Choosing one fills every step for you, by the same rules a hand-built agent follows, and you can change anything afterwards. An archetype also plans Career Levels 1 to 10, so each later level fills itself in from that plan when you level up.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/agent-builder.dark.webp"><img src="images/agent-builder.light.webp" alt="The agent builder on its Concept step, with a card for each archetype"></picture></p>
+<p><picture><img src="images/agent-builder.light.webp" alt="The agent builder on its Concept step, with a card for each archetype"></picture></p>
 <h2>Starting level</h2>
 <p>Your GC sets the level games start at. Level 1 is usual, and Level 0 suits a game about initial training (the agent has only an origin and 6 vitality). If the game starts above Level 1, the builder makes your Level 1 agent first, and you then gain each level after it in turn.</p>
 <h2>Finishing the agent</h2>

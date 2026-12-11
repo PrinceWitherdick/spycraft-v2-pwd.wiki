@@ -5,7 +5,7 @@
 <p>Chases, brainwashing, hacking, infiltration, interrogation, manhunts and seductions are played as Dramatic Conflicts: a contest of chosen Strategies rather than blow by blow. The GC starts one, and everyone takes part from the <strong>Dramatic Conflicts</strong> window (the chess knight in the Token tools).</p>
 <h2>The board</h2>
 <p>The bar along the top is the <strong>Lead</strong>, from 0 to 10. One side is the Predator, who wins by driving the Lead to 0; the other is the Prey, who wins by pushing it to 10. The round and its length are above it; facts such as a chase's distance, and the round's steps, are under it. Below the board, your cards and the rolls are on the left. The column on the right tells you what to do now and shows where both sides stand.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/conflict-board.dark.webp"><img src="images/conflict-board.light.webp" alt="The Dramatic Conflicts window showing a chase, with the agents on one side and their pursuers on the other"></picture></p>
+<p><picture><img src="images/conflict-board.light.webp" alt="The Dramatic Conflicts window showing a chase, with the agents on one side and their pursuers on the other"></picture></p>
 <h2>A round</h2>
 <ol>
 <li><strong>Choose.</strong> You see your side's hand of Strategy cards. Cards whose requirements you don't meet are dimmed and say why. Pick one in secret; the other side sees only that you've picked.</li>

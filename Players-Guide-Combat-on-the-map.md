@@ -16,7 +16,7 @@
 <li><strong>The attack card</strong> says hit or miss against the target's Defense. On a hit, roll damage from it. The damage card's <em>Apply</em> button deals it to the target, who may then have saves to make.</li>
 </ol>
 <p>Shots are counted per weapon, and Reload refills from your ammunition. A threat on a hit can be activated for a critical hit, and the GC can activate an error as a critical miss.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/attack-card.dark.webp"><img src="images/attack-card.light.webp" alt="An attack's card in the chat log for Anton Varek's Glock 17, with the roll and buttons to boost it or set the Defense"></picture></p>
+<p><picture><img src="images/attack-card.light.webp" alt="An attack's card in the chat log for Anton Varek's Glock 17, with the roll and buttons to boost it or set the Defense"></picture></p>
 <h2>Being hurt</h2>
 <p>Ordinary hits take vitality; critical hits and damage past 0 vitality take wounds. Conditions appear as status effects on your token and change your numbers on their own. The card that brings a condition often says how to end it.</p>
 <h2>Catching your breath</h2>

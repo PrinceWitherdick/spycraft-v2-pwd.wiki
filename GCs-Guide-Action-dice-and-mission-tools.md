@@ -3,7 +3,7 @@
 *From the [GC's Guide](GCs-Guide).*
 
 <p>Your action dice and the agents' are on Game Control's <strong>Action dice</strong> page, and your tools for the mission and the scene on its <strong>Mission</strong> page. The dice in the Token tools open Game Control on the Action dice page.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/action-dice.dark.webp"><img src="images/action-dice.light.webp" alt="Game Control's Action dice page, with the GC's 6 dice and each agent's pool"></picture></p>
+<p><picture><img src="images/action-dice.light.webp" alt="Game Control's Action dice page, with the GC's 6 dice and each agent's pool"></picture></p>
 <h2>Your dice</h2>
 <p>In the box at the top of the Action dice page:</p>
 <ul>

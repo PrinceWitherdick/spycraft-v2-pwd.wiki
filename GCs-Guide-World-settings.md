@@ -11,6 +11,6 @@
 <li><strong>Testing</strong>: the test macros.</li>
 </ul>
 <p><strong>All settings</strong> opens Foundry's Configure Settings, which also holds the map-reading switches (cover, blasts, terrain, surfaces, light, occupied squares, numerical advantage, nowhere to flee, grapples, flight, doors, sight, and weather, noise and distance) and the optional Linguistics rule.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/gc-toolkit-settings.dark.webp"><img src="images/gc-toolkit-settings.light.webp" alt="Game Control's Settings page, gathering the system's world settings"></picture></p>
+<p><picture><img src="images/gc-toolkit-settings.light.webp" alt="Game Control's Settings page, gathering the system's world settings"></picture></p>
 <h2>Campaign qualities</h2>
 <p>Campaign qualities bend the rules to suit a genre. The season's are chosen from the settings and hold for every mission; a mission's own are scripted in the ledger or added in play for your dice. They exclude each other where the book says, and the window suggests a handful for each genre. Most apply themselves: XP and levelling, action dice, DCs, damage, ranges, gear Caliber and more.</p>

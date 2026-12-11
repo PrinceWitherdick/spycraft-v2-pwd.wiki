@@ -10,7 +10,7 @@
 <li><strong>Game Control's Campaign page</strong>, opened for the first GC to load it, to set the agents' Organization, the campaign's name, the starting level and the initiative rules.</li>
 <li><strong>A welcome card</strong>, shown only to GCs, naming the optional modules for 3D dice and weapon animations and whether each is on.</li>
 </ul>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/welcome-card.dark.webp"><img src="images/welcome-card.light.webp" alt="The welcome card in the chat log, naming the recommended modules and whether each is on"></picture></p>
+<p><picture><img src="images/welcome-card.light.webp" alt="The welcome card in the chat log, naming the recommended modules and whether each is on"></picture></p>
 <h2>The Token tools</h2>
 <p>The system adds buttons to the Token controls on the left of the map. These are for GCs only:</p>
 <ul>
@@ -21,7 +21,7 @@
 <li><strong>Hazards</strong> (the flame): put a fire, smoke, gas or a light on the map.</li>
 </ul>
 <p>These are for everyone: <strong>Dramatic Conflicts</strong> (the chess knight), <strong>Intel</strong> (the figure in a hat) and the catalog browser (the magnifying glass). In the catalog, NPCs and agencies are listed for GCs alone.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/token-tools.dark.webp"><img src="images/token-tools.light.webp" alt="The Token controls on the left of the map, with the system's tools added"></picture></p>
+<p><picture><img src="images/token-tools.light.webp" alt="The Token controls on the left of the map, with the system's tools added"></picture></p>
 <h2>Compendiums</h2>
 <p>The system's compendiums sit in three folders: character options (classes, Talents, Specialties, feats), gear (gear, gadget Mechanisms, armor, weapons, vehicles, upgrades and ammunition) and Game Control (sample NPCs, sample agencies, Dramatic Conflict Strategies, macros and these guides). Players can read all of them but the NPCs and agencies.</p>
 <p>Every entry cites the rulebook page it comes from. Descriptions are short and in the system's own words; the importer can add the book's own text from your copy (see <em>The importer and the rulebook reader</em>).</p>

@@ -14,11 +14,11 @@
 <li><strong>Skills</strong>, with their ranks, focuses and fortes.</li>
 </ul>
 <p>A label in a box is usually a button: click a save, Initiative, a check bonus, a skill or a weapon's name to roll it. Hover over any total to see what it's made of.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/agent-sheet-front.dark.webp"><img src="images/agent-sheet-front.light.webp" alt="The Classic agent sheet's Front for Julian Ashcombe, a premade gentleman spy"></picture></p>
+<p><picture><img src="images/agent-sheet-front.light.webp" alt="The Classic agent sheet's Front for Julian Ashcombe, a premade gentleman spy"></picture></p>
 <h2>The Back</h2>
 <p>The left column holds your profile (Faction or Freelance, looks, XP, Reputation or Net Worth, Interests), Subplots, contacts, mission gear and carrying capacity. The right column holds proficiencies, class abilities, feat abilities, Wealth, and the Vehicle and Vehicle Weapon boxes.</p>
 <p>Feats and abilities with something to do in play show buttons: an action to take, a stance to enter, a use to spend. The sheet counts their uses per round, scene, session or mission.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/agent-sheet-back.dark.webp"><img src="images/agent-sheet-back.light.webp" alt="The Classic agent sheet's Back for Julian Ashcombe, with his subplot, contacts, proficiencies and abilities"></picture></p>
+<p><picture><img src="images/agent-sheet-back.light.webp" alt="The Classic agent sheet's Back for Julian Ashcombe, with his subplot, contacts, proficiencies and abilities"></picture></p>
 <h2>Healing, resting and other tools</h2>
 <p>A row of buttons holds a few things you'll want now and then. On the Classic sheet it's under the Action Dice on the Front; on the agent file the dice spends are in the rail's Action Dice tray and the rest at the top of the Field tab:</p>
 <ul>

@@ -18,7 +18,7 @@
 <li><strong>Hail Mary</strong>: spend 1 action die to drop the untrained error penalty, 3 to lift the result cap, or 4 to make a passive or secret check active.</li>
 </ul>
 <p>Only what the chosen check takes is shown: a box for a Bribe in its place, say, appears only on a Bribe-tagged check. The dialog also counts failed tries at the same check this scene, and refuses a check the rules say can't be tried again.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/check-dialog.dark.webp"><img src="images/check-dialog.light.webp" alt="The dialog for an Athletics (Climb) check as a quick roll: the check, the DC, a modifier and a read-out of the roll, with the rest folded under Advanced"></picture></p>
+<p><picture><img src="images/check-dialog.light.webp" alt="The dialog for an Athletics (Climb) check as a quick roll: the check, the DC, a modifier and a read-out of the roll, with the rest folded under Advanced"></picture></p>
 <h2>The card</h2>
 <p>The chat card shows the natural roll, the total and what went into it, the result cap, and the threat and error ranges. Its buttons:</p>
 <ul>
@@ -28,7 +28,7 @@
 <li><strong>Other buttons</strong> come with some checks: <em>Roll beside them</em> for a Grunt next to a teammate's Power Lifting or Forced March check, <em>Hide an item here</em> on a Stash Item (Scenery) check, and an ability's own way to activate an error, such as a Cleaner's on a search of a square they spoiled. Jinx asks as you activate an opponent's error.</li><li><strong>Apply the result</strong> carries out what the check does, for the checks the system can resolve. Usually the GC presses it; for some checks on your own agent, such as healing yourself, you may press it once the GC can no longer activate an error.</li>
 </ul>
 <p>The GC may raise the DC with a die before you do anything else with the card.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/check-card.dark.webp"><img src="images/check-card.light.webp" alt="An Athletics (Climb) check's card in the chat log: a 15 on the die, succeeding against DC 15, with buttons to boost it"></picture></p>
+<p><picture><img src="images/check-card.light.webp" alt="An Athletics (Climb) check's card in the chat log: a 15 on the die, succeeding against DC 15, with buttons to boost it"></picture></p>
 <h2>Other rolls</h2>
 <ul>
 <li><strong>Saves</strong> and <strong>Initiative</strong> roll from their rows on the Front. Rolling Initiative joins you to the combat if you aren't in it yet.</li>

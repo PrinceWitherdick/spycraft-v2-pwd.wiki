@@ -15,7 +15,7 @@
 <p>The sheet's other tabs are <strong>Combat</strong> (attacks, saves, conditions and injuries), <strong>Disposition</strong> and <strong>Notes</strong>; the Modern sheet also has a <strong>Skills</strong> tab, in place of the Record. <em>Things to check</em> at the top lists anything that breaks the NPC rules.</p>
 <h2>Sample NPCs</h2>
 <p>The Sample NPCs compendium holds the book's sample NPCs and animals, the security drone and the vehicle crew member, ready to drag onto a scene. They follow the mission's Threat Level like any other NPC.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/npc-sheet.dark.webp"><img src="images/npc-sheet.light.webp" alt="The Classic sheet of the Hitman, a sample NPC, on its Record tab"></picture></p>
+<p><picture><img src="images/npc-sheet.light.webp" alt="The Classic sheet of the Hitman, a sample NPC, on its Record tab"></picture></p>
 <h2>NPCs in play</h2>
 <ul>
 <li>A standard NPC has no vitality: each hit calls for a Damage save against the damage it has taken this scene, shown on its Record (in the Modern sheet's header).</li>
@@ -27,4 +27,4 @@
 <p>An organization actor has the five Power Ratings (Goals, History, Image, Sites, Tools), with its goals, turning points, Image facets, Sites and Tools chosen against them. The sheet shows the total, the market value and the Agency pool. Drop agents and NPCs on it to make them members; leaders and members see what membership gives them. A Faction agent's gear is limited by its organization's Tools, and Dramatic Conflicts take a side's Ratings from its organization.</p>
 <p>An organization opens on the Classic sheet, laid out like the Organization Record Worksheet, and a vehicle on one after the record sheet's Vehicle box; each has a Modern layout under Configure Sheet, and both read as text until the edit switch shows their fields. A vehicle's crew, speed and damage can be changed while it's locked.</p>
 <p>The Sample Agencies compendium holds the book's four example agencies, built as generic organizations.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="images/organization-sheet.dark.webp"><img src="images/organization-sheet.light.webp" alt="The Classic sheet of a sample agency, on its Worksheet tab"></picture></p>
+<p><picture><img src="images/organization-sheet.light.webp" alt="The Classic sheet of a sample agency, on its Worksheet tab"></picture></p>
